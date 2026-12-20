@@ -12,6 +12,9 @@ class UsersTable
     public static function configure(Table $table): Table
     {
         return $table
+            ->emptyStateIcon('heroicon-o-users')
+            ->emptyStateHeading('No users found')
+            ->emptyStateDescription('Add a staff account to give someone access to PawCare.')
             ->columns([
                 TextColumn::make('id')
                     ->label('ID')
